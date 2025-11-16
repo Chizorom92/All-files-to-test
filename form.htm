@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="netflix2.css">
+</head>
+<body>
+    <style>
+        /* * {box-sizing: border-box;} */
+
+
+        body{
+            background-color: rgb(54, 55, 79);
+        }
+
+        .test{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 30px;
+            flex-direction: column;
+
+             display: flex;
+            flex-direction: column;
+            border: none ;
+            max-width: 400px;
+            padding: 10px;
+            padding-bottom: 30px;
+            background-color: rgb(112, 105, 196);
+            margin: auto;
+            margin-top: 20vh ;
+            border-radius: 10px;
+            box-shadow: 1px 1px 30px gold;
+            
+            /* text-align: center; */
+        }
+
+        hr{
+            text-align: center;
+            width: 250px;
+            
+            
+        }
+
+        h1{
+            text-align: center;
+            margin-right: 10%;
+            color: white;
+            margin-bottom: 1px;
+            font-size: 180%;
+            font-weight: 100px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+
+
+        #name, #password, #passkey{
+            padding: 10px;
+            font-size: 100%;
+            border-radius: 15px;
+            border: 1px solid white;
+            color: white;
+            background-color: rgb(176, 176, 244);
+            
+            
+        }
+
+        #passkey:hover{
+            box-shadow: 1px 1px 20px rgb(180, 157, 26);
+        }
+        #name:hover{
+            box-shadow: 1px 1px 20px rgb(195, 170, 27);
+        }
+        #password:hover{
+            box-shadow: 1px 1px 20px rgb(210, 183, 30);
+        }
+
+        form{
+            width: 200px;
+            margin-top: 20px;
+
+        }
+
+        label{
+            color: white;
+            font-weight: 100%;
+        }
+
+        #login{
+            padding: 6px;
+            width: 150px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 10px;
+            border: none;
+            font-size: 110%;
+            font-weight: 40%;
+            font-family: cursive;
+            margin-left: 30px ;
+        }
+
+        #login:hover{
+            background-color: aquamarine;
+            
+            
+        }
+
+        
+@media (max-width: 600px){
+    .test{
+        width: 250px;
+    }
+#name, #password, #passkey{
+    padding: 5px;
+    font: 20px;
+    width: 85%;
+
+}
+
+#login{
+    font-size: 15px;
+    width: 30%;
+    padding: 2px;
+    margin-left: 55px;
+}
+
+}
+    </style>
+
+    
+
+
+
+
+        <div class="test">
+
+        <h1>&#128274   Secure Login</h1>
+
+        <hr>
+            <form action="#">
+                <label for="">Username</label> <br>
+                <input type="text" id="name" placeholder="Chizyblak" required> <br> <br> <br>
+
+                <label for="">Paasword</label><br>
+                <input type="password" id="password" placeholder="********" minlength="4" maxlength="8" required><br> <br>
+
+                <label for="">Passkey</label> <br>
+                <input type="password" id="passkey" placeholder="1234" minlength="4" maxlength="4" required><br><br>
+
+
+
+                <input type="submit" value="Login &#8594" id="login">           
+            </form>
+                
+        
+        </div>
+
+
+
+
+    
+
+
+        
+
+
+    
+
+
+
+    
+</body>
+</html>
